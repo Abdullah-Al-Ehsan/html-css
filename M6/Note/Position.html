@@ -1,0 +1,72 @@
+
+<!--   static   → normal flow (default)   -->
+<!--   relative → move myself, keep my space   -->
+<!--   absolute → move myself, lose my space   -->
+<!--   fixed    → stick to screen   -->
+<!--   sticky   → normal flow → then stick to a specific position  -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Position - Beginner Friendly</title>
+<link rel="stylesheet" href="Position.css">
+
+</head>
+
+<body>
+
+<h2>1. Static (Default)</h2>
+<div class="box static">Static box 1</div>
+<div class="box static">Static box 2</div>
+
+<hr>
+
+<h2>2. Relative</h2>
+<div class="box static">Normal box</div>
+<div class="box relative">
+    Relative box<br>
+    (moved but ager space dhore rakhse)
+</div>
+
+
+
+
+<h2 class="absolute-heading">3. Absolute</h2>      
+<div class="parent">                        <!-- .absolute element is positioned relative to .parent -->
+    Parent (relative)
+     <div class="box absolute">
+         Absolute box
+     </div>
+</div>
+
+<hr>
+
+<h2>4. Fixed</h2>
+<div class="box fixed">
+    Fixed box<br>
+    (scroll page)
+</div>
+
+<p style="height:300px">
+Scroll down to see fixed box stay on screen.
+</p>
+
+<hr>
+
+<h2>5. Sticky</h2>
+<div class="box sticky">
+    Sticky box
+</div>
+
+<p style="height:700px">
+<br><br>
+Scroll down.<br>
+Sticky acts normal<br>
+then it sticks <br>
+in a specific position.
+
+</p>
+
+</body>
+</html>

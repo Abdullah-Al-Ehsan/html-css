@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid - Complete Guide</title>
+    <link rel="stylesheet" href="grid.css">
+</head>
+<body>
+
+    <h2> CSS GRID </h2>
+
+
+    <!-- 1. Basic Grid -->
+    <h3>1. Basic Grid (display: grid)</h3>
+    <div class="grid-basic">
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+        <div class="item">Item 4</div>
+    </div>
+
+
+    <!-- 2. Columns with Fixed Width -->
+    <h3>2. Fixed Width Columns (grid-template-columns: 200px 200px 200px)</h3>
+    <div class="grid-columns">
+        <div class="item">200px</div>
+        <div class="item">200px</div>
+        <div class="item">200px</div>
+    </div>
+
+
+    <!-- 3. Flexible Columns (fr) -->
+    <h3>3. Flexible Columns (grid-template-columns: 1fr 2fr 1fr)</h3>
+    <div class="grid-columns-fr">
+        <div class="item">1fr</div>
+        <div class="item">2fr (double of 1fr)</div>
+        <div class="item">1fr</div>
+    </div>
+
+
+    <!-- 4. Mixed Columns -->
+    <h3>4. Mixed Columns (grid-template-columns: 200px 1fr 150px)</h3>
+    <div class="grid-columns-mix">
+        <div class="item">200px Fixed</div>
+        <div class="item">150px Fixed</div>
+        <div class="item">1fr Flexible  [baki jayga nie nibe]</div>
+    </div>
+
+
+
+
+
+    <!-- 5. Defined Rows -->
+    <h3>5. Defined Rows (grid-template-rows: 100px 150px)</h3>
+    <div class="grid-rows">
+        <div class="item">80px tall</div>
+        <div class="item">80px tall</div>
+        <div class="item">80px tall</div>
+        <div class="item">80px tall</div>
+        <div class="item">120px tall</div>
+        <div class="item">120px tall</div>
+    </div>
+
+
+
+    <!-- 8. Auto Rows -->
+    <h3>8. Auto Rows (grid-auto-rows: 120px)</h3>
+    <div class="grid-auto-rows">
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+        <div class="item">Item 4</div>
+        <div class="item">Item 5</div>
+        <div class="item">All rows 120px</div>
+    </div>
+
+
+    <!-- 9. Minmax -->
+    <h3>9. Minmax (minmax(150px, 1fr))</h3>
+    <div class="grid-minmax">
+        <div class="item">Min 150px</div>
+        <div class="item">Max 1fr</div>
+        <div class="item">Resize browser!</div>
+    </div>
+
+
+
+    <!-- 10. Auto-fit (RESPONSIVE!) -->
+    <h3>10. Auto-fit - [ Responsive! ] (repeat(auto-fit, minmax(200px, 1fr)))</h3>
+    <div class="note">
+        <strong> Resize your browser!</strong> Columns automatically adjust.
+    </div>
+    <div class="grid-auto-fit">
+        <div class="item">Responsive</div>
+        <div class="item">Auto</div>
+        <div class="item">Columns</div>
+        <div class="item">Magic!</div>
+        <div class="item">Resize</div>
+        <div class="item">Browser</div>
+    </div>
+
+
+    <!-- 11. Item Placement -->
+    <h3>11. Item Placement (grid-column, grid-row)</h3>
+    <div class="grid-placement">
+        <div class="item">1</div>
+        <div class="item item-span-2">Spans 2 Columns</div>
+        <div class="item">3</div>
+        <div class="item item-span-row">Spans 2 Rows</div>
+        <div class="item">5</div>
+        <div class="item">6</div>
+    </div>
+
+
+    <!-- 12. Align Items -->
+    <h3>12. Align Items (justify-items, align-items)</h3>
+    <div class="grid-align">
+        <div class="item">Item Centered </div>
+        <div class="item">In each Cells</div>
+        <div class="item">Both verticlly and horizontally</div>
+    </div>
+
+
+    <!-- 13. Align Content -->
+    <h3>13. Align Content (justify-content, align-content)</h3>
+    <div class="grid-content">
+        <div class="item">Grid</div>
+        <div class="item">Is</div>
+        <div class="item">Centered</div>
+        <div class="item">In</div>
+        <div class="item">Container</div>
+    </div>
+
+
+    <!-- 14. Grid Template Areas (BEST FOR LAYOUTS!) -->
+    <h3>14. Grid Template Areas </h3>
+    <div class="grid-areas">
+        <div class="item header">Header</div>
+        <div class="item main">main</div>
+        <div class="item sidebar">Sidebar</div>
+        <div class="item content">Main Content</div>
+        <div class="item aside">Aside</div>
+        <div class="item footer">Footer</div>
+    </div>
+      
+
+</body>
+</html>

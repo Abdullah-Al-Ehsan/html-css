@@ -1,0 +1,175 @@
+
+/* Basic grid property */
+
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* All grid items */
+.item {
+    background-color: #64B5F6;
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
+
+
+
+
+
+
+/* 1. Basic Grid */
+.grid-basic {
+    display: grid;
+    gap: 5px;
+}
+
+/*Columns*/
+
+/* 2. Fixed Columns */
+.grid-columns {
+    display: grid;
+    grid-template-columns: 200px 200px 200px;
+    gap: 5px;
+}
+
+/* 3. Flexible Columns */
+.grid-columns-fr {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 5px;
+}
+
+/* 4. Mixed Columns */
+.grid-columns-mix {
+    display: grid;
+    grid-template-columns: 200px 150px 1fr ;
+    gap: 5px;
+}
+
+
+/*Rows*/
+
+/* 5. Defined Rows */
+.grid-rows {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;  /* 6 ta element ache,4 ta col diyechi,baki 2 ta element*/
+                                             /* er jonno arekta row hobe*/
+    grid-template-rows: 80px 120px ;      /*1st row 80px, 2nd row 120px*/
+    gap: 10px 20px; /* row-gap , column-gap */
+}
+
+
+/* 8. Auto Rows */
+.grid-auto-rows {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);  /* insted of 1fr 1fr 1fr, use repeat */
+    grid-auto-rows: 120px;  /* all rows height */
+    gap: 5px;
+}
+
+
+/* 9. Minmax */
+.grid-minmax {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(150px, 1fr));  /* never go bellow 150px and 3 col width*/
+    gap: 5px;                                              /*can grow according to space */
+}
+
+
+/* 10. Auto-fit (responsive) */
+.grid-auto-fit {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 5px;
+}
+
+/* 11. Item Placement */
+.grid-placement {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 100px;
+    gap: 5px;
+}
+
+
+.item-span-2 {
+    grid-column: span 2;   /*This item will take 2 columns space */
+}
+
+.item-span-row {
+    grid-row: span 2;    /*This item will take 2 rows space */
+}
+
+/* 12. Align Items */
+.grid-align {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 100px;
+    gap: 5px;
+    border: 1px solid red;   /* border disi pura grid er */
+
+    justify-items: center; /* horizontal center korsi every cell er items gulo*/
+    align-items: center;   /* vertical alignment inside cell */
+}
+
+/* 13. Align Content */
+.grid-content {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);    /*fixed width*/
+    grid-auto-rows: 100px;
+    gap: 5px;
+
+    justify-content: center;  /* align whole grid horizontally */
+    align-content: center;    /* align whole grid vertically */
+    height: 300px;            /*pura grid er height*/
+}
+
+
+
+/* 14. Grid Template Areas */
+
+  /* span diye try korbo, eta just janar jonno */
+
+.grid-areas {
+    display: grid;
+    grid-template-columns: 100px 1fr 100px;
+    grid-template-rows: 50px 1fr 50px;
+    grid-template-areas:
+        "header  header  main"     /* Repeating a name = spanning rows.*/
+        "sidebar content aside"
+        "footer  footer  footer";  /* 3 ta col ei thaka lagbe */
+    gap: 5px;
+}
+
+/* Connecti*/
+.header { grid-area: header; }    /* Place this element in the area named header */
+.main {grid-area: main;}
+.sidebar { grid-area: sidebar; }
+.content { grid-area: content; }
+.aside { grid-area: aside; }
+.footer { grid-area: footer; }
+
+
+
+
+/* 
+
+When to Use Grid:
+
+ Page layouts (header, sidebar, content, footer)
+ Card grids (products, blog posts, galleries)
+ Dashboard layouts
+ Any 2D layout (rows AND columns)
+
+
+
+ Quick Tips:
+
+Use fr for flexible sizing
+Use auto-fit for responsive grids
+Use minmax() to control min/max sizes
+Use grid-template-areas for complex layouts
+Use gap instead of margins for spacing
+
+ */
