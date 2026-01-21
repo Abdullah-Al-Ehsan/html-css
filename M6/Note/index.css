@@ -1,0 +1,76 @@
+
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* Same look for all boxes */
+.box {
+    width: 250px;
+    padding: 10px;
+    margin: 10px 0px;
+    border: 2px solid black;
+    background: #eee;
+}
+
+/* ---------------------------------
+   1. STATIC (DEFAULT)
+---------------------------------- */
+.static {
+   /* No position written → static */
+}
+
+/* ---------------------------------
+   2. RELATIVE
+---------------------------------- */
+/* Moves from its normal place */
+/* BUT space is still kept */
+.relative {
+    position: relative;
+    top: 20px;
+    left: 20px;
+}
+
+.absolute-heading {padding-top: 40px;}
+
+
+/* ---------------------------------
+   3. ABSOLUTE
+---------------------------------- */
+/* Parent MUST be relative */
+.parent {
+    position: relative;
+    height: 150px;
+    border: 2px dashed rgb(143, 109, 109);
+    margin-bottom: 40px;
+}
+
+/* Absolute child */
+.absolute {
+    position: absolute;
+    top: 30px;
+    left: 10px;
+}
+
+
+/* ---------------------------------
+   4. FIXED
+---------------------------------- */
+/* Stays on screen */
+.fixed {
+    position: fixed;
+    top: 10px;
+    left: 650px;
+    background: lightyellow;
+}
+
+/* ---------------------------------
+   5. STICKY
+---------------------------------- */
+/* Normal → then sticks */
+.sticky {
+    position: sticky;
+    top: 0;
+    background: lightblue;
+}
