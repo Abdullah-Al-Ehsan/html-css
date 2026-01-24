@@ -1,0 +1,58 @@
+
+
+.container{      
+    background-color: azure;    
+}
+
+.header, .navbar, .main, .addv, .chat, .footer{
+
+    border: 2px solid gold;
+    padding: 20px;
+}
+
+.navbar{
+    list-style: none;
+}
+
+
+
+.header { grid-area: header;}   /* .header element header namok area te place hobe */
+.navbar { grid-area: navbar;}
+.main { grid-area: main;}
+.addv { grid-area: addv;}
+.chat { grid-area: chat;}
+.footer { grid-area: footer;}
+
+
+.container{
+
+    display: grid;
+    gap: 20px;
+
+    grid-template-areas: 
+    
+    "header   header    header    header"
+    "navbar   main      main      addv"
+    "navbar   main      main      chat"
+    "footer   footer    footer    footer"
+    ;
+}
+
+
+/* responsiveness */
+
+@media(max-width:576px){
+    
+    .container{
+
+         grid-template-areas:
+    "header"
+    "navbar"
+    "main"
+    "addv"
+    "chat"
+    "footer"
+    ;
+    
+    }
+}

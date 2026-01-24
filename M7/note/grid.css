@@ -132,6 +132,16 @@ body {
 
   /* span diye try korbo, eta just janar jonno */
 
+
+/* Connecti*/
+.header { grid-area: header; }    /* Place .header element in the area named header */
+.main {grid-area: main;}
+.sidebar { grid-area: sidebar; }
+.content { grid-area: content; }
+.aside { grid-area: aside; }
+.footer { grid-area: footer; }
+
+
 .grid-areas {
     display: grid;
     grid-template-columns: 100px 1fr 100px;
@@ -142,14 +152,6 @@ body {
         "footer  footer  footer";  /* 3 ta col ei thaka lagbe */
     gap: 5px;
 }
-
-/* Connecti*/
-.header { grid-area: header; }    /* Place this element in the area named header */
-.main {grid-area: main;}
-.sidebar { grid-area: sidebar; }
-.content { grid-area: content; }
-.aside { grid-area: aside; }
-.footer { grid-area: footer; }
 
 
 
