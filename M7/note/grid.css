@@ -73,7 +73,7 @@ body {
 .grid-minmax {
     display: grid;
     grid-template-columns: repeat(3, minmax(150px, 1fr));  /* never go bellow 150px and 3 col width*/
-    gap: 5px;                                              /*can grow according to space */
+    gap: 5px;                                              /*and can grow according to space */
 }
 
 
@@ -81,6 +81,7 @@ body {
 .grid-auto-fit {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    grid-auto-rows: minmax(180px, auto); 
     gap: 5px;
 }
 

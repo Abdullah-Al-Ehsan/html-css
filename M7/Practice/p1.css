@@ -1,0 +1,29 @@
+
+.container{
+   
+    max-width: 1600px;  /* means 1600px er beshi screen hole bakita space thakbe */
+    display: grid;
+    gap: 20px 10px;
+    grid-template-columns: repeat(4, 1fr);   /*.food-image soman 4 ta vag hobe full screen er, 1 row te 4 ta col*/
+    grid-auto-rows: 250px;   /* all grid rows height */
+}
+
+
+ /* responsive */
+.food-image img {     
+    width: 100%;     /* image fills the full width of its parent .food-image */
+    height: 100%;    /* eta dile image 250px purota cover korbe, na dile img er natural size-based bosbe*/
+}
+
+.food-image{
+    border: 2px solid skyblue;
+}
+
+
+@media(max-width: 1000px){         /* <= 1000px screen er jonno new container */
+  
+    .container{
+        grid-template-columns: repeat(3,1fr);
+        grid-auto-rows: 200px;
+    }
+}
