@@ -1,0 +1,25 @@
+
+.box-container{
+
+    max-width: 1600px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(3, 180px) 50px 50px;   /* total 5 rows here */
+    gap: 20px;
+    text-align: center;
+}
+
+.box{
+    background-color: burlywood;
+}
+
+#sidebar{
+    grid-row: span 5;
+    background-color: burlywood;
+}
+
+
+#footer{
+    grid-column: span 3;
+    background-color: burlywood;
+}
