@@ -101,11 +101,85 @@
 
 
 
+
+/* Team section */
+
+
+.team-section{
+    max-width: 1536px;
+    margin: 70px auto;
+    align-items: center;
+}
+
+.team-img{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.team-img img{
+     margin: 20px 80px;
+}
+
+
+
+.teams-headerText  .quick-list{
+     font-size: 3rem;
+     color: #727272;
+     font-weight: 600;
+}
+
+
+.teams-headerText  .of-our{
+     font-size: 3rem;
+     color: #131313;
+     font-weight: 700;
+}
+
+
+.teams-headerText  .features{
+     font-size: 3rem;
+     color: #FF900E;
+     font-weight: 700;
+}
+
+
+.team-description{
+    font-size: 1rem;
+     color: #727272;
+     margin-bottom: 30px;
+}
+
+
+
+
+
+
+
+
+
 /* Responsive media query*/
 
-@media screen and (max-width: 576px){
+@media screen and (max-width: 992px){
+
 
     .navbar, .nav-links{
         flex-direction: column;
     }
+
+
+
+
+    .team-section{
+        flex-direction: column;
+    }
+
+    .team-img{
+      grid-template-columns: repeat(1, 1fr);
+   }
+
+   .team-content{
+     width: 40%;
+   }
+
+
 }
