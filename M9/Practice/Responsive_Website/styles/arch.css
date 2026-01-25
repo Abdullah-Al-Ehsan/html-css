@@ -152,6 +152,54 @@
 
 
 
+/*Card css*/
+
+
+.fact-headerText{
+    font-size: 3rem;
+    font-weight: 700;
+    color: #131313;
+}
+
+.fact-description{
+    font-size: 1rem;
+    color: #727277;
+    width: 540px;
+}
+
+.card-image{
+    display: flex;
+}
+
+.fact-card{
+    border: 1px solid #FF900E;
+    border-radius: 8px;
+    margin: 100px;
+    padding: 40px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.fact-card h4{
+    font-size: 3rem;
+    font-weight: 600;
+    color: #424242;
+    margin: 10px 0px;
+}
+
+.fact-card h5{
+    font-size: 1.20rem;
+    font-weight: 600;
+    color: #727272;
+    margin: 5px;
+}
+
+
+
+
+
+
 
 
 
@@ -166,9 +214,6 @@
         flex-direction: column;
     }
 
-
-
-
     .team-section{
         flex-direction: column;
     }
@@ -181,5 +226,12 @@
      width: 40%;
    }
 
+   .card-image{
+    display: flex;
+    flex-direction: column;
+   }
 
+   .fact-card{
+          margin: 40px 200px;
+     }
 }
