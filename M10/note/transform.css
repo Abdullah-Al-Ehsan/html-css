@@ -1,0 +1,84 @@
+
+/* 
+    :root { } - CSS VARIABLES
+    
+    WHY USE :root?
+    - Write a value ONCE, use it EVERYWHERE
+    - Change in ONE place, updates ALL
+    - Example: Change --main-color once, all boxes change!
+    
+    ============================================
+    */
+    
+    
+    :root {
+        --main-color: #4CAF50;      /* Green color */
+        --box-size: 120px;          /* Box size */
+        --speed: 0.3s;              /* Animation speed */
+    }
+    body {
+        font-family: Arial, sans-serif;
+        padding: 40px;
+        background-color: #f0f0f0;
+        text-align: center;
+    }
+    p {
+        color: #666;
+        margin-bottom: 40px;
+    }
+
+    .container {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        flex-wrap: wrap;
+    }
+
+
+    /* Base box style */
+    .box {
+        width: var(--box-size);     /* Using variable! */
+        height: var(--box-size);    /* Using variable! */
+        background-color: var(--main-color);  /* Using variable! */
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: transform var(--speed);  /* Using variable! */
+    }
+
+
+    /* 
+    ============================================
+    TRANSFORM - Changes how element looks/moves
+    ============================================
+    */
+
+    /* 1. SCALE - Make bigger */
+    .scale:hover {
+        transform: scale(1.3);  /* 1.3 = 130% size (bigger) */
+    }
+
+    /* 2. ROTATE */
+    .rotate:hover {
+        transform: rotate(20deg);  /* rotate 20 degrees clck-wise */
+    }
+
+    /* 3. TRANSLATE - Move position */
+    .translate:hover {
+        transform: translateY(-20px); /* translateY(-20px) = move UP 20px */
+    }
+
+    /* 4. Scale + Rotate  */
+    .combine:hover {
+        transform: scale(1.2) rotate(10deg);  /* Scale AND rotate at same time! */
+    }
+    
+    .label {
+        margin-top: 10px;
+        font-size: 14px;
+        color: black;
+    }
